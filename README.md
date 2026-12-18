@@ -14,7 +14,7 @@ Software Engineer with 8+ years of experience building scalable backend services
 ## Experience
 
 ### Software Engineer — Red Hat
-*Raleigh, USA · Jun 2020 – Present*
+*Raleigh, USA · Jun 2020 – Dec 2026*
 
 **Platform & Feature Development**
 * Led end-to-end architecture and rollout of Pod Security Admission (PSA) in OpenShift Operator Lifecycle Manager (OLM), authoring the RFC and aligning stakeholders. Engineered backward compatibility by extending a labeling controller, preserving existing permission workflows during the transition.
