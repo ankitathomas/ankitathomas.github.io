@@ -1,0 +1,10 @@
+title: Ankita Therese Thomas
+description: Software Engineer — Backend, Distributed Systems, Kubernetes & OpenShift
+url: https://ankitathomas.github.io
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  0: jekyll-seo-tag
